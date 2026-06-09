@@ -1,0 +1,6 @@
+{
+  "name": "FitSphere Pro",
+  "description": "Production-grade SaaS platform for Gym Management and AI Fitness Coach.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
